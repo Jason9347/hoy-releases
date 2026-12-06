@@ -3,6 +3,15 @@
     <channel>
         <title>Hoy</title>
         <item>
+            <title>Hoy 1.0 (36)</title>
+            <pubDate>Sun, 06 Dec 2026 17:32:22 +0000</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>The phone's notes list now matches the Mac's. Pinned notes sit at the top of the list, and previews leave out lines that are only tags.</p>]]></description>
+            <enclosure url="https://github.com/Jason9347/hoy-releases/releases/download/v1.0-36/Hoy-1.0-36.dmg" type="application/octet-stream" sparkle:edSignature="WSDtLklgmffSMwRM30BND6hLzMIcVjbDuKjC5o9CW5Fw9GpZABXPpCt4gPZLuMOnQi9AbbLIA5isPuKnIlSwBw==" length="5545536"/>
+        </item>
+        <item>
             <title>Hoy 1.0 (35)</title>
             <pubDate>Sun, 06 Dec 2026 12:32:07 +0000</pubDate>
             <sparkle:version>35</sparkle:version>
