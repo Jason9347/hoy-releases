@@ -3,6 +3,15 @@
     <channel>
         <title>Hoy</title>
         <item>
+            <title>Hoy 1.0 (35)</title>
+            <pubDate>Sun, 06 Dec 2026 12:32:07 +0000</pubDate>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Improvements and fixes.</p>]]></description>
+            <enclosure url="https://github.com/Jason9347/hoy-releases/releases/download/v1.0-35/Hoy-1.0-35.dmg" type="application/octet-stream" sparkle:edSignature="txU2uIVQMy7rGJfu2X4bpDMLL5z00z8+6qBhT+mf7In5gTPkpOQxosNwLyKPTtpZhb9a/AXLh8mISyj8mA/lBA==" length="5548227"/>
+        </item>
+        <item>
             <title>Hoy 1.0 (32)</title>
             <pubDate>Sat, 31 Oct 2026 14:55:29 +0000</pubDate>
             <sparkle:version>32</sparkle:version>
